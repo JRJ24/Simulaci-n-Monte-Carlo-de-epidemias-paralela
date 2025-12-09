@@ -1,0 +1,7 @@
+Configuración,Cores,Tiempo (ms),SpeedUp,Tipo de Ejecución,Fecha de Ejecución
+Secuencial,1,52031,1.00x,Simulación Única,8/12/2025
+Paralela,1,51192,1.05x,Scaling Paralelo,8/12/2025
+Paralela,2,26242,2.05x,Scaling Paralelo,8/12/2025
+Paralela,4,16483,3.26x,Scaling Paralelo,8/12/2025
+Paralela,8,10541,5.09x,Scaling Paralelo,8/12/2025
+Secuencial,1,54500,1.00x,Simulación Única,7/12/2025

@@ -1,0 +1,14 @@
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\bin\Debug\net10.0\Paralela.exe
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\bin\Debug\net10.0\Paralela.deps.json
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\bin\Debug\net10.0\Paralela.runtimeconfig.json
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\bin\Debug\net10.0\Paralela.dll
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\bin\Debug\net10.0\Paralela.pdb
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.AssemblyInfoInputs.cache
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.AssemblyInfo.cs
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.csproj.CoreCompileInputs.cache
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.dll
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\refint\Paralela.dll
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.pdb
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\Paralela.genruntimeconfig.cache
+C:\Users\rjstu\Documents\ProyectoFinalParalela\code\paralela\obj\Debug\net10.0\ref\Paralela.dll
